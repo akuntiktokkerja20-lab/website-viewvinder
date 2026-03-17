@@ -1,0 +1,2 @@
+# website-viewvinder
+dilarang menduplikat
